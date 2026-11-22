@@ -158,13 +158,13 @@ export const PrismaHero = ({
       <div className="prisma-wash" aria-hidden="true" />
       <div className="prisma-grain" aria-hidden="true" />
       <div className="prisma-editorial-copy">
-        <motion.p className="eyebrow" {...entrance(0.1)}>YASH JAIN · INDEPENDENT DEVELOPER & ANALYST</motion.p>
+        <motion.p className="eyebrow" {...entrance(0.1)}>YASH JAIN · INDEPENDENT DEVELOPER</motion.p>
         <h1 id="hero-title">
           <WordsPullUp text="Digital solutions." />
           <WordsPullUp text="Built for business." className="prisma-title-accent" />
         </h1>
         <motion.p className="prisma-lead" {...entrance(0.25)}>
-          Websites that represent your business. Data that informs your decisions.
+          Websites that represent your business.
           Automation that takes care of the repetitive work.
         </motion.p>
         <motion.div className="prisma-actions" {...entrance(0.4)}>

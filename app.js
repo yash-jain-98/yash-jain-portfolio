@@ -46,21 +46,6 @@ const serviceContent = {
     demo: () => webDemo(),
     caption: "Try the preview: switch between desktop and mobile.",
   },
-  data: {
-    kicker: "DATA ANALYTICS & REPORTING",
-    title: "Less guesswork.<br>More understanding.",
-    description:
-      "Bring scattered spreadsheets and business questions into focus. I create useful reports and dashboards that make your data easier to explore, understand, and act on.",
-    items: [
-      "Power BI & Excel dashboards",
-      "SQL analysis & business reporting",
-      "Data cleaning, preparation & visualization",
-    ],
-    cta: "Let’s explore your data",
-    service: "Data analytics & reporting",
-    demo: () => dashboardDemo(),
-    caption: "Explore the sample data: switch the reporting period.",
-  },
   auto: {
     kicker: "AUTOMATION & WORKFLOWS",
     title: "Less everyday effort.<br>More time for ideas.",
@@ -397,7 +382,6 @@ function createEmailDraft({ name, replyTo, service, message, phone }) {
 const enquiryServices = {
   automation: "Automation & workflows",
   websites: "Websites & digital marketing",
-  analytics: "Data analytics & reporting",
 };
 const requestedService = enquiryServices[new URLSearchParams(window.location.search).get("service")];
 if ($("#service") && requestedService) $("#service").value = requestedService;

@@ -35,19 +35,4 @@ export const serviceInsights = {
       ["Built for the handover", "Choose custom code, WordPress or Shopify around your editing needs, with guidance for routine updates."],
     ],
   },
-  analytics: {
-    title: "Better decisions start with useful data.",
-    intro: "Business adoption and employer priorities point to the value of analysis. A useful report still needs clear definitions, reliable inputs and a question to answer.",
-    stats: [
-      { value: "39.85%", label: "of EU enterprises performed data analytics", scope: "European Union · 2025", detail: "Internally or through an external provider. Eurostat ICT survey covers enterprises with at least 10 employees/self-employed persons in selected sectors.", source: eurostat },
-      { value: "13.85%", label: "used an external provider for data analytics", scope: "European Union · 2025", detail: "Share of enterprises in the same survey. This overlaps with the total analytics figure; the two percentages should not be added.", source: eurostat },
-      { value: "7 in 10", label: "surveyed employers considered analytical thinking essential", scope: "Global employer survey · 2025", detail: "World Economic Forum employer findings, rather than a measure of dashboard adoption.", source: wef },
-    ],
-    features: [
-      ["Measures everyone understands", "Define KPIs, date ranges and calculation rules before building the report."],
-      ["Filters that answer questions", "Explore performance by the relevant period, product, customer group or business unit."],
-      ["Checked against the source", "Review duplicates, missing values and joins, then reconcile key totals with the underlying files."],
-      ["A practical refresh plan", "Agree manual or scheduled refresh, required access and licences, with notes for the person maintaining the report."],
-    ],
-  },
 };

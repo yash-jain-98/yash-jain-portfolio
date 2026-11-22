@@ -25,10 +25,10 @@ const clarityTag = `<!-- CLARITY:START -->
     <!-- CLARITY:END -->`;
 const person = {
   "@type": "Person", "@id": personId, name: "Yash Jain", url: `${origin}/`,
-  jobTitle: "Freelance web developer and data analyst", email: "mailto:works.yashjain@gmail.com",
+  jobTitle: "Freelance web developer and automation specialist", email: "mailto:works.yashjain@gmail.com",
   sameAs: ["https://github.com/yash-jain-98", "https://www.linkedin.com/in/yash-jain-surat/"],
 };
-const website = { "@type": "WebSite", "@id": websiteId, url: `${origin}/`, name: "Yash Jain — Websites, Data & Automation", publisher: { "@id": personId }, inLanguage: "en" };
+const website = { "@type": "WebSite", "@id": websiteId, url: `${origin}/`, name: "Yash Jain — Websites & AI Automation", publisher: { "@id": personId }, inLanguage: "en" };
 function replaceRegion(html, name, content) {
   const pattern = new RegExp(`<!-- ${name}:START -->[\\s\\S]*?<!-- ${name}:END -->`);
   if (!pattern.test(html)) throw new Error(`Missing generated region ${name}`);
@@ -63,7 +63,7 @@ function decorate(html, { path, title, description, service, collection = false 
   }
   if (collection) {
     page.mainEntity = { "@id": `${url}#project-list` };
-    const ordered = ["auto", "web", "analytics"].flatMap(category => projects.filter(project => project.category === category));
+    const ordered = ["auto", "web"].flatMap(category => projects.filter(project => project.category === category));
     graph.push({ "@type": "ItemList", "@id": `${url}#project-list`, numberOfItems: projects.length,
       itemListElement: ordered.map((project, index) => ({ "@type": "ListItem", position: index + 1,
         name: project.title, url: `${url}#project-${project.id}` })),
@@ -80,7 +80,7 @@ function decorate(html, { path, title, description, service, collection = false 
     <meta property="og:description" content="${e(description)}" />
     <meta property="og:url" content="${url}" />
     <meta property="og:image" content="${origin}/hero-workspace.png" />
-    <meta property="og:image:alt" content="A calm workspace with a laptop — Yash Jain, websites, data and automation" />
+    <meta property="og:image:alt" content="A calm workspace with a laptop — Yash Jain, websites and automation" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${e(title)}" />
     <meta name="twitter:description" content="${e(description)}" />
@@ -114,8 +114,8 @@ home = replaceRegion(home, "PROJECTS", projectGroups(projects));
 home = replaceRegion(home, "SERVICE-LINKS", serviceLinks("Read about each service", "service-page-links"));
 home = replaceRegion(home, "FOOTER-SERVICES", serviceLinks("Services", "footer-services"));
 home = decorate(home, {
-  path: "/", title: "Yash Jain | Freelance Websites, Data Analytics & Automation",
-  description: "Yash Jain builds business websites, Power BI reports and custom automations for clients in India and Australia. Explore projects and discuss your requirements.",
+  path: "/", title: "Yash Jain | Freelance Websites & AI Automation",
+  description: "Yash Jain builds business websites and custom automations for clients in India and Australia. Explore projects and discuss your requirements.",
 });
 writeFileSync("index.html", home);
 
@@ -125,8 +125,8 @@ catalogue = replaceRegion(catalogue, "PROJECTS", projectGroups(projects));
 catalogue = replaceRegion(catalogue, "FOOTER-SERVICES", serviceLinks("Services", "footer-services"));
 catalogue = catalogue.replace(/<noscript\s*>[\s\S]*?<\/noscript\s*>/g, "");
 catalogue = decorate(catalogue, {
-  path: "/projects/", title: "Website, Analytics & Automation Projects | Yash Jain", collection: true,
-  description: `Explore ${projects.length} projects by Yash Jain: five custom automations, four live business websites, and data analytics projects with source files.`,
+  path: "/projects/", title: "Websites & Automation Projects | Yash Jain", collection: true,
+  description: `Explore ${projects.length} projects by Yash Jain: five custom automations and four live business websites.`,
 });
 writeFileSync("projects/index.html", catalogue);
 
