@@ -1,8 +1,42 @@
 // Curated projects and evidence-based case summaries. See docs/project-sources.md.
 window.PORTFOLIO_DATA = {
-  "updatedAt": "2026-10-10",
-  "publicRepositoriesReviewed": 42,
+  "updatedAt": "2026-12-02",
+  "publicRepositoriesReviewed": 43,
   "projects": [
+    {
+      "id": "hargrave-ward-thorne",
+      "sourceType": "website",
+      "repo": "yash-jain-98/hargrave-ward-thorne-law-firm",
+      "title": "Hargrave, Ward & Thorne LLP",
+      "category": "web",
+      "categoryName": "WEB DEVELOPMENT",
+      "tags": [
+        "Website development",
+        "Legal practice",
+        "Responsive UI"
+      ],
+      "desc": "A six-page institutional website for a corporate and trial law firm with practice scopes, filterable attorney dossiers, case briefs, and consultation intake.",
+      "details": "A multi-page website built for Hargrave, Ward & Thorne LLP, a sample corporate and trial law firm brand. Visitors can explore six practice groups, filter attorneys by office or discipline, read representative case briefs and legal briefings in accessible modals, and submit a preliminary conflict-check consultation request.",
+      "kind": "Law firm website",
+      "highlights": [
+        "Six-page architecture covering Firm, Practice Areas, Attorneys, Matters, Insights, and Contact",
+        "Filterable partner directory plus interactive case-brief, dossier, and briefing modals",
+        "Client consultation and conflict-check intake form with validation"
+      ],
+      "artifacts": [],
+      "updatedAt": "2026-12-02",
+      "url": "https://github.com/yash-jain-98/hargrave-ward-thorne-law-firm",
+      "image": "project-assets/hargrave-ward-thorne.svg",
+      "imageAlt": "Hargrave, Ward & Thorne LLP — illustrative website project cover",
+      "imageLabel": "PROJECT ILLUSTRATION",
+      "caseStudy": {
+        "problem": "Present a corporate and trial law firm with real-world depth instead of a generic demo.",
+        "contribution": "Designed and built a six-page site with bespoke editorial imagery and interactive directories.",
+        "result": "A live multi-page law firm website hosted on GitHub Pages with filterable directories."
+      },
+      "demoUrl": "https://yash-jain-98.github.io/hargrave-ward-thorne-law-firm/",
+      "codeUrl": null
+    },
     {
       "id": "australian-boat-parties",
       "sourceType": "website",

@@ -69,7 +69,7 @@ export const services = [
       ["Can you set up and maintain my Google Business Profile?", "Yes, for eligible businesses. I can help with setup, verification steps, business details, categories, services and ongoing updates. Verification and profile approval remain with Google; maintaining a profile does not guarantee a particular local ranking."],
       ["What is the difference between SEO, AEO and GEO?", "SEO focuses on discovery through search engines. AEO focuses on content that directly answers customer questions. GEO focuses on helping generative AI systems understand and reference useful content. They overlap through clear structure, accurate business information and credible content. No service can guarantee inclusion in an AI answer."],
     ],
-    projectIds: ["australian-boat-parties", "roohani-rang", "singhvi-interiors", "akruti-wholesale"],
+    projectIds: ["hargrave-ward-thorne", "australian-boat-parties", "roohani-rang", "singhvi-interiors", "akruti-wholesale"],
     cta: "Let’s connect your website and marketing.",
   },
 ];

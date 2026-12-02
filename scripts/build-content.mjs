@@ -102,9 +102,12 @@ function decorate(html, { path, title, description, service, collection = false 
 
 function updateProjectCounts(html) {
   const count = category => category === "all" ? projects.length : projects.filter(project => project.category === category).length;
+  const ghCount = projects.filter(project => project.repo).length;
   return html.replace(/(<strong id="gallery-total">)\d+(<\/strong>)/g, `$1${projects.length}$2`)
     .replace(/(data-filter-count="([^"]+)">)\d+/g, (_, start, category) => start + count(category))
-    .replace(/\d+ GitHub projects/g, `${projects.filter(project => project.repo).length} GitHub projects`);
+    .replace(/\d+ live websites?/g, `${count("web")} live ${count("web") === 1 ? "website" : "websites"}`)
+    .replace(/\d+ GitHub projects?/g, `${ghCount} GitHub ${ghCount === 1 ? "project" : "projects"}`)
+    .replace(/\d+ custom workflows?/g, `${count("auto")} custom ${count("auto") === 1 ? "workflow" : "workflows"}`);
 }
 
 let home = updateProjectCounts(read("index.html"));
@@ -126,7 +129,7 @@ catalogue = replaceRegion(catalogue, "FOOTER-SERVICES", serviceLinks("Services",
 catalogue = catalogue.replace(/<noscript\s*>[\s\S]*?<\/noscript\s*>/g, "");
 catalogue = decorate(catalogue, {
   path: "/projects/", title: "Websites & Automation Projects | Yash Jain", collection: true,
-  description: `Explore ${projects.length} projects by Yash Jain: five custom automations and four live business websites.`,
+  description: `Explore ${projects.length} projects by Yash Jain: five custom automations and five live business websites.`,
 });
 writeFileSync("projects/index.html", catalogue);
 

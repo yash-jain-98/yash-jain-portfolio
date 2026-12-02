@@ -281,7 +281,9 @@ document.body.classList.add("gallery-enhanced");
 function projectResources(project) {
   const links = projectActionLinks(project);
   const note = project.sourceType === "website"
-    ? "The demo opens the live business website. A public source-code link has not been supplied."
+    ? (project.repo && project.url
+      ? "The demo opens the live website, and View project files opens the GitHub repository."
+      : "The demo opens the live business website. A public source-code link has not been supplied.")
     : project.sourceType === "custom"
       ? "Workflow described by Yash. A public demo and source-code link have not been supplied."
       : "Source files and recorded findings are available below. No live demo is currently linked.";
